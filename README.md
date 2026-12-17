@@ -163,6 +163,7 @@ _A curated[^curation_details] list of awesome resources on lifespan extension[^d
   c. [Gut–Mitochondria Axis](https://agerevive.com/learn/gut-mitochondria-axis) - Educational article on gut metabolites and mitochondrial biology.
   d. [What Is Urolithin A](https://agerevive.com/learn/what-is-urolithin-a) - Primer on urolithin A as a gut-derived mitochondrial metabolite.
 2. [Calder Brief — Biotech Hub](https://calder-brief.pages.dev/biotech-hub.html) - News and explainers on CRISPR, gene editing, and longevity science.
+3. [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Multilingual (`15` languages) preventive health knowledge hub with `41` browser-based clinical risk & metabolic calculators (`16` core WHO Asia-Pacific tools covering cardiovascular risk, eGFR, FIB-4, MELD, FRAX, BMI/BMR), `5` `SKILL.md` skills, and a read-only zero-auth MCP server (`CC BY 4.0`).
 
 ## Biotech & Pharmaceutical Companies
 
